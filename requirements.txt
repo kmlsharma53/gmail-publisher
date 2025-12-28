@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+google-auth-oauthlib
+google-api-python-client
+redis
+openai
+python-dotenv
+jinja2
+python-multipart
+python-dateutil
